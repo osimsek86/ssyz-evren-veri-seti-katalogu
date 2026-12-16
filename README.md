@@ -1,4 +1,4 @@
-# evren-turkish-cv-datasets-catalog
+# evren-veri-seti-katalogu
 
 
 **[EVREN](https://evren.ssyz.org.tr/users/u19979974710e)** platformunda `CC-BY-4.0` lisansıyla yayımlanan **342 adet bilgisayarlı görü veri setinin (`3.292.480` görsel · `31.363.042` etiket)** makine tarafından okunabilir `CSV`/`JSON` indeksi, CLI arama aracı ve keşif defteri (`Jupyter Notebook`).
